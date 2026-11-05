@@ -5,12 +5,10 @@ import LayoutPpal from "./layouts/LayoutPpal"
 import Inicio from "./pages/Inicio"
 import Docentes from "./pages/Docentes"
 import Materias from "./pages/Materias"
-import Login from "./pages/Login"
 
 function App() {
   return (
     <Routes>
-      <Route path="/login" element={<Login />} />
       <Route path="/" element={<LayoutPpal />}>
         <Route index element={<Inicio />} />
         <Route path="alumnos" element={<Alumnos />} />

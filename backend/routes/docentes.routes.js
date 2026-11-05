@@ -1,11 +1,11 @@
 const express = require("express") 
-// const docenteController = require("../controllers/docente.controller")
+// const docenteController = require("../controllers/docentes.controller")
 const { 
     obtenerDocentes, 
     obtenerDocente, 
     crearDocente, 
     actualizarDocente, 
-    eliminarDocente } = require("../controllers/docente.controller")
+    eliminarDocente } = require("../controllers/docentes.controller")
 const router = express.Router() 
 
 router.get("/", obtenerDocentes) 

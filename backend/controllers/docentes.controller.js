@@ -1,4 +1,4 @@
-const Alumno = require("../models/Docente") 
+const Docente = require("../models/Docente")
 
 async function obtenerDocentes(req, res) { 
     const docentes = await Docente.find()
